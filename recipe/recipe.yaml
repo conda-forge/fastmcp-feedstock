@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: fastmcp
-  version: "4.2.9"
+  version: "4.2.10"
 
 recipe:
   name: ${{ name|lower }}
@@ -11,14 +11,14 @@ recipe:
 
 source:
   - url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fastmcp-${{ version }}.tar.gz
-    sha256: 9562b4c763a40ec08b9d38a05957062b5c33ec8616fb2935c3ba1650a4741774
+    sha256: 3bf4e2e8efdd6ea96a84bbc091249edb575dd9ac6566eed3bcd748d6247f9943
     target_directory: fastmcp/
   - url: https://pypi.org/packages/source/${{ name[0] }}/fastmcp-slim/fastmcp_slim-${{ version }}.tar.gz
-    sha256: 4f2ba0a526170c602d748171ba364256e471c4a28ca7b6935cb7cd5802a5c6ba
+    sha256: dc0513078d42a5f4382c827ea137fa72a7e437040d2233881a36be7c3e22d4cd
     target_directory: fastmcp-slim/
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
